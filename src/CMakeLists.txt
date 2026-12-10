@@ -92,7 +92,6 @@ target_link_libraries(granatier
     KF6::Crash
     KF6::I18n
     KF6::XmlGui
-    Qt6::Xml
     Qt6::Widgets
     Qt6::Svg
     KF6::IconThemes
